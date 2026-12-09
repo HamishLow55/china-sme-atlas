@@ -9,7 +9,7 @@
     "sha256": "05770ce526d9bc4aa4810b1fd29e5ceb75ea2113dc938401e05f6583ab9c576b",
     "source_type": "company_annual_report",
     "original_document_id": "wenyi_annual_2021",
-    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to Financial reports/Sanjia filings/wenyi_annual_2021.pdf, outside Git. Issuer named 文一科技股份有限公司 (stock 600520) at this filing date, before the 2024/2025 rename to 三佳科技/产投三佳(安徽)科技股份有限公司; confirmed from this filing's own 公司股票简况 table (physical p5: 股票简称 文一科技, 变更前股票简称 中发科技). No printed/physical page offset.",
+    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to the maintainer's local archive, outside Git. Issuer named 文一科技股份有限公司 (stock 600520) at this filing date, before the 2024/2025 rename to 三佳科技/产投三佳(安徽)科技股份有限公司; confirmed from this filing's own 公司股票简况 table (physical p5: 股票简称 文一科技, 变更前股票简称 中发科技). No printed/physical page offset.",
     "page_count": 197,
     "locator_kind": "pdf"
   },
@@ -23,7 +23,7 @@
     "sha256": "999f4ce0fb38ddd93fa5ff0ed6a3c46dfaa94e9cf912ecf2ca546be34ab884f0",
     "source_type": "company_annual_report",
     "original_document_id": "wenyi_annual_2022",
-    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to Financial reports/Sanjia filings/wenyi_annual_2022.pdf, outside Git. No printed/physical page offset.",
+    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to the maintainer's local archive, outside Git. No printed/physical page offset.",
     "page_count": 184,
     "locator_kind": "pdf"
   },
@@ -37,7 +37,7 @@
     "sha256": "fd1f6c0f607606537794aad401fa0eeb2195edf2c015f4b18139a379dfcd4493",
     "source_type": "company_annual_report",
     "original_document_id": "wenyi_annual_2023",
-    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to Financial reports/Sanjia filings/wenyi_annual_2023.pdf, outside Git. No printed/physical page offset. Issuer still named 文一科技股份有限公司 at this filing date.",
+    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to the maintainer's local archive, outside Git. No printed/physical page offset. Issuer still named 文一科技股份有限公司 at this filing date.",
     "page_count": 216,
     "locator_kind": "pdf"
   },
@@ -51,7 +51,7 @@
     "sha256": "c001e51a1f8f18aad6ae77680c578b50ba27aaa2e2c6f816f0c3407f331ea53d",
     "source_type": "company_annual_report",
     "original_document_id": "sanjia_annual_2024",
-    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to Financial reports/Sanjia filings/sanjia_annual_2024.pdf, outside Git. The issuer's own 公司股票简况 table in THIS filing (physical p5) already shows 股票简称 三佳科技, 变更前股票简称 文一科技 -- i.e. the rename to Sanjia happened before this FY2024 annual report was filed (Apr 2025), even though the report covers FY2024 when the issuer still traded as Wenyi for most of the year. No printed/physical page offset.",
+    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to the maintainer's local archive, outside Git. The issuer's own 公司股票简况 table in THIS filing (physical p5) already shows 股票简称 三佳科技, 变更前股票简称 文一科技 -- i.e. the rename to Sanjia happened before this FY2024 annual report was filed (Apr 2025), even though the report covers FY2024 when the issuer still traded as Wenyi for most of the year. No printed/physical page offset.",
     "page_count": 203,
     "locator_kind": "pdf"
   },
@@ -65,7 +65,7 @@
     "sha256": "abdd84795a00f54bc6818477436310bccfc8145a1849b568fd7e1a9664da65b8",
     "source_type": "company_annual_report",
     "original_document_id": "sanjia_annual_2025",
-    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to Financial reports/Sanjia filings/sanjia_annual_2025.pdf, outside Git. No printed/physical page offset.",
+    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to the maintainer's local archive, outside Git. No printed/physical page offset.",
     "page_count": 224,
     "locator_kind": "pdf"
   },
@@ -79,7 +79,7 @@
     "sha256": "3043210727776a2467b62afdc5bd1ffd7dc739e5b20bce4844d020f8cc8a732f",
     "source_type": "company_annual_report",
     "original_document_id": "sanjia_interim_2026h1",
-    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to Financial reports/Sanjia filings/sanjia_interim_2026h1.pdf, outside Git. No printed/physical page offset.",
+    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to the maintainer's local archive, outside Git. No printed/physical page offset.",
     "page_count": 172,
     "locator_kind": "pdf"
   },
@@ -93,7 +93,7 @@
     "sha256": "ad82a9736b0e10d178c2cd076b0e7744f22748302a88042fd9c82e6794690137",
     "source_type": "company_annual_report",
     "original_document_id": "sanjia_zhonghe_acquisition_2025",
-    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to Financial reports/Sanjia filings/sanjia_zhonghe_acquisition_announcement_2025.pdf, outside Git. Announcement type, not an annual/interim report; source_type recorded as company_annual_report for registry-field compatibility only -- content is a transaction announcement disclosing the target's (Zhonghe's) own basic information and FY2023/FY2024 audited revenue and net profit. No printed/physical page offset; the financial table at the bottom of physical p8 continues onto physical p9 (header row on p8, values on p9 -- cited to p9 per the page-break convention in docs/Extraction Failure Modes.md).",
+    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to the maintainer's local archive, outside Git. Announcement type, not an annual/interim report; source_type recorded as company_annual_report for registry-field compatibility only -- content is a transaction announcement disclosing the target's (Zhonghe's) own basic information and FY2023/FY2024 audited revenue and net profit. No printed/physical page offset; the financial table at the bottom of physical p8 continues onto physical p9 (header row on p8, values on p9 -- cited to p9 per the page-break convention in docs/Extraction Failure Modes.md).",
     "page_count": 21,
     "locator_kind": "pdf"
   }

@@ -221,7 +221,7 @@
     "original_document_id": "hwatsing_2022",
     "page_count": 238,
     "locator_kind": "pdf",
-    "notes": "The FY2022 annual report, the gap in every Hwatsing series noted by the HBM step reports (base_die_cmp, thinning, tsv_cmp_reveal). Downloaded from cninfo during the W5 resolution wave (2026-10-01); saved to the maintainer's local archive (not distributed): Financial reports/Hwatsing filings/hwatsing_fy2022_annual_report.pdf. Hash and page count computed directly from the downloaded file."
+    "notes": "The FY2022 annual report, the gap in every Hwatsing series noted by the HBM step reports (base_die_cmp, thinning, tsv_cmp_reveal). Downloaded from cninfo during the W5 resolution wave (2026-10-01); saved to the maintainer's local archive (not distributed). Hash and page count computed directly from the downloaded file."
   },
   {
     "source_id": "hwatsing_placement_2026",
@@ -235,7 +235,7 @@
     "original_document_id": "hwatsing_placement_2026",
     "page_count": 141,
     "locator_kind": "pdf",
-    "notes": "Registration-draft (注册稿) prospectus for the 2026 placement, filed separately from and much longer than the earlier, shorter 2026年度向特定对象发行A股股票预案 (52pp '预案'/plan, already on disk as 'Hwatsing 2026 Private Placement Plan.pdf' but never registered as an Atlas source; that document lacks the backlog/shipment/capacity series used here and was not registered in its place). Downloaded from cninfo during the W5 resolution wave (2026-10-01); saved to the maintainer's local archive (not distributed): Financial reports/Hwatsing filings/hwatsing_2026_placement_prospectus.pdf."
+    "notes": "Registration-draft (注册稿) prospectus for the 2026 placement, filed separately from and much longer than the earlier, shorter 2026年度向特定对象发行A股股票预案 (52pp '预案'/plan, already on disk as 'Hwatsing 2026 Private Placement Plan.pdf' but never registered as an Atlas source; that document lacks the backlog/shipment/capacity series used here and was not registered in its place). Downloaded from cninfo during the W5 resolution wave (2026-10-01); saved to the maintainer's local archive (not distributed)."
   },
   {
     "source_id": "hwatsing_inquiry_2026_06",
@@ -249,7 +249,7 @@
     "original_document_id": "hwatsing_inquiry_2026_06",
     "page_count": 75,
     "locator_kind": "pdf",
-    "notes": "Final/updated version of the inquiry reply. An almost-identical reply was filed two days earlier (2026-06-24, finalpage/2026-06-24/1225383057.PDF, 76pp) and itself explicitly superseded by a '问询函回复更新' notice dated 2026-06-26; diff against the 06-24 version is limited to a few reflowed table cells (CMP/implant/thinning application-field ordering) plus one added sentence ('未超出原客户群体范围'), not the figures used here. The 06-24 version was downloaded for comparison but is not separately registered, to avoid a same_fact_restated duplicate. Downloaded from cninfo during the W5 resolution wave (2026-10-01); saved to the maintainer's local archive (not distributed): Financial reports/Hwatsing filings/hwatsing_inquiry_reply_20260626.pdf (the 06-24 copy is saved alongside it as hwatsing_inquiry_reply_20260624.pdf, unregistered)."
+    "notes": "Final/updated version of the inquiry reply. An almost-identical reply was filed two days earlier (2026-06-24, finalpage/2026-06-24/1225383057.PDF, 76pp) and itself explicitly superseded by a '问询函回复更新' notice dated 2026-06-26; diff against the 06-24 version is limited to a few reflowed table cells (CMP/implant/thinning application-field ordering) plus one added sentence ('未超出原客户群体范围'), not the figures used here. The 06-24 version was downloaded for comparison but is not separately registered, to avoid a same_fact_restated duplicate. Downloaded from cninfo during the W5 resolution wave (2026-10-01); saved to the maintainer's local archive (not distributed), with the 06-24 copy saved alongside it, unregistered."
   },
   {
     "source_id": "hwatsing_xinyu_2024",
@@ -263,7 +263,7 @@
     "original_document_id": "hwatsing_xinyu_2024",
     "page_count": 21,
     "locator_kind": "pdf",
-    "notes": "The 'Xinyu acquisition announcement' requested by base_die_implant: Hwatsing and/or its Shanghai subsidiary acquiring the remaining 82% equity of 芯嵛半导体（上海）有限公司 (then a 参股子公司/associate) for CNY 1,004.5m cash, against a board-approved 100% equity valuation of CNY 1,225m (1,541.43% markup on book net assets), with a 2024/2025/2026 earn-out performance-commitment structure. A separate, later announcement (finalpage/2025-04-01/1222971715.PDF, 'about completing the acquisition') confirms closing but was not needed for the figures extracted here and is not registered. Downloaded from cninfo during the W5 resolution wave (2026-10-01); saved to the maintainer's local archive (not distributed): Financial reports/Hwatsing filings/hwatsing_xinyu_acquisition_20241225.pdf."
+    "notes": "The 'Xinyu acquisition announcement' requested by base_die_implant: Hwatsing and/or its Shanghai subsidiary acquiring the remaining 82% equity of 芯嵛半导体（上海）有限公司 (then a 参股子公司/associate) for CNY 1,004.5m cash, against a board-approved 100% equity valuation of CNY 1,225m (1,541.43% markup on book net assets), with a 2024/2025/2026 earn-out performance-commitment structure. A separate, later announcement (finalpage/2025-04-01/1222971715.PDF, 'about completing the acquisition') confirms closing but was not needed for the figures extracted here and is not registered. Downloaded from cninfo during the W5 resolution wave (2026-10-01); saved to the maintainer's local archive (not distributed)."
   },
   {
     "source_id": "hwatsing_placement_listing_20261016",

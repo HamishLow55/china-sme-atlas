@@ -81,7 +81,7 @@
     "original_document_id": "naura_2021",
     "page_count": 210,
     "locator_kind": "pdf",
-    "notes": "Original downloaded from CNINFO after local company-folder, Financial reports/_inbox/Assorted sources filename and read-only OSINT inventory found no matching annual original. Cover issuer/year verified; physical page count and SHA-256 checked. Newly registered source reopens operational sweep; registration is not extraction completeness."
+    "notes": "Original downloaded from CNINFO after local archive filename searches and a read-only OSINT inventory found no matching annual original. Cover issuer/year verified; physical page count and SHA-256 checked. Newly registered source reopens operational sweep; registration is not extraction completeness."
   },
   {
     "source_id": "naura_2022",
@@ -95,7 +95,7 @@
     "original_document_id": "naura_2022",
     "page_count": 186,
     "locator_kind": "pdf",
-    "notes": "Original downloaded from CNINFO after local company-folder, Financial reports/_inbox/Assorted sources filename and read-only OSINT inventory found no matching annual original. Cover issuer/year verified; physical page count and SHA-256 checked. Newly registered source reopens operational sweep; registration is not extraction completeness."
+    "notes": "Original downloaded from CNINFO after local archive filename searches and a read-only OSINT inventory found no matching annual original. Cover issuer/year verified; physical page count and SHA-256 checked. Newly registered source reopens operational sweep; registration is not extraction completeness."
   },
   {
     "source_id": "naura_h1_2024",
