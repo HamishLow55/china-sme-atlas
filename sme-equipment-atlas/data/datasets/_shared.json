@@ -73,7 +73,7 @@
     "claim_basis": "industry_association_reported",
     "git_values_allowed": true,
     "access": "member_bulletins_publicly_reposted",
-    "license_notes": "Bulletins marked 行业内交流; transcribed figures and a hash index committed, PDFs held locally and not redistributed. Survey of domestic makers (semiconductor equipment revenue >= CNY 10m); 'semiconductor equipment' includes solar-cell equipment. Data layer only; no derived values.",
+    "license_notes": "Bulletins marked 行业内交流; transcribed industry totals and a hash index committed (firm-level top-10 rankings not included), PDFs held locally and not redistributed. Survey of domestic makers (semiconductor equipment revenue >= CNY 10m); 'semiconductor equipment' includes solar-cell equipment. Data layer only; no derived values.",
     "market_definitions": {}
   }
 ]

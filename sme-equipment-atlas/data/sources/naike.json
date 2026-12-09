@@ -9,7 +9,7 @@
     "sha256": "985a76268baf7baf8e7bc826bc4df8351fa185880929fb342644c76c9451ca2b",
     "source_type": "company_annual_report",
     "original_document_id": "naike_ipo_2022",
-    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally (shasum -a 256, pdfinfo). Saved to Financial reports/Naike filings/naike_ipo_prospectus_2022.pdf, outside Git. PRINTED/PHYSICAL PAGE OFFSET: the prospectus body uses its own printed section numbering '1-1-N'; physical page = printed number + 1 throughout the MD&A section used here (verified at physical pp133-139, 245-249, where the footer reads '1-1-132' through '1-1-248'). All evidence.page values below are PHYSICAL pdftotext page numbers; the printed '1-1-N' equivalent is physical-1.",
+    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally (shasum -a 256, pdfinfo). Saved to the maintainer's local archive, outside Git. PRINTED/PHYSICAL PAGE OFFSET: the prospectus body uses its own printed section numbering '1-1-N'; physical page = printed number + 1 throughout the MD&A section used here (verified at physical pp133-139, 245-249, where the footer reads '1-1-132' through '1-1-248'). All evidence.page values below are PHYSICAL pdftotext page numbers; the printed '1-1-N' equivalent is physical-1.",
     "page_count": 394,
     "locator_kind": "pdf"
   },
@@ -23,7 +23,7 @@
     "sha256": "4ccab6221b3f1d24d0f34a6166ddef23f77baa432d817edb7911a290c98f278e",
     "source_type": "company_annual_report",
     "original_document_id": "naike_annual_2022",
-    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to Financial reports/Naike filings/naike_annual_2022.pdf, outside Git. No printed/physical page offset (footer page numbers match pdftotext physical pages exactly).",
+    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to the maintainer's local archive, outside Git. No printed/physical page offset (footer page numbers match pdftotext physical pages exactly).",
     "page_count": 217,
     "locator_kind": "pdf"
   },
@@ -37,7 +37,7 @@
     "sha256": "139d895751c574bea5148c1105fe7cb70775e0aa142a26fdbf2d0602bb9f55ba",
     "source_type": "company_annual_report",
     "original_document_id": "naike_annual_2023",
-    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to Financial reports/Naike filings/naike_annual_2023.pdf, outside Git. No printed/physical page offset.",
+    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to the maintainer's local archive, outside Git. No printed/physical page offset.",
     "page_count": 263,
     "locator_kind": "pdf"
   },
@@ -51,7 +51,7 @@
     "sha256": "e7c9bb2700c396ab66e569c1d85377a2582cde5b6e5c980df390c089ce45ab6d",
     "source_type": "company_annual_report",
     "original_document_id": "naike_annual_2024",
-    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to Financial reports/Naike filings/naike_annual_2024.pdf, outside Git. No printed/physical page offset.",
+    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to the maintainer's local archive, outside Git. No printed/physical page offset.",
     "page_count": 269,
     "locator_kind": "pdf"
   },
@@ -65,7 +65,7 @@
     "sha256": "d0fcbba28ad4b1bbf554af878a509c2f6bb0e097aab260f762406d6dbca8221f",
     "source_type": "company_annual_report",
     "original_document_id": "naike_annual_2025",
-    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to Financial reports/Naike filings/naike_annual_2025.pdf, outside Git. No printed/physical page offset (footer '8 / 262' etc. matches pdftotext physical page 8).",
+    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to the maintainer's local archive, outside Git. No printed/physical page offset (footer '8 / 262' etc. matches pdftotext physical page 8).",
     "page_count": 262,
     "locator_kind": "pdf"
   },
@@ -79,7 +79,7 @@
     "sha256": "f57d114ccee21c7268957f55ef84a14615b8581b56e6a80589179ed37a1c2cc9",
     "source_type": "company_annual_report",
     "original_document_id": "naike_interim_2026h1",
-    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to Financial reports/Naike filings/naike_interim_2026h1.pdf, outside Git. No printed/physical page offset.",
+    "notes": "Downloaded from the cninfo static-finalpage URL above; sha256 and page_count computed locally. Saved to the maintainer's local archive, outside Git. No printed/physical page offset.",
     "page_count": 190,
     "locator_kind": "pdf"
   },

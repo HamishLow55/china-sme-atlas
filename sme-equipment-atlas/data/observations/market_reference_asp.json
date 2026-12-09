@@ -44,7 +44,7 @@
   "precision": "bounded_as_reported",
   "revision_of": "",
   "reporting_basis": "original",
-  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'DUVi'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Citation to be confirmed against the report."
+  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'DUVi'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Source: Nicholas Brown and Saif M. Khan, \"DUV Immersion Lithography: The Foundation of the US AI Advantage\" (Center for Technology & Statecraft, September 2026), Figure 6, https://techstatecraft.org/duv/. Reproduced with credit, pending CTS's confirmation."
  },
  {
   "observation_id": "REF-ASP-ARF-DRY-2026",
@@ -91,7 +91,7 @@
   "precision": "bounded_as_reported",
   "revision_of": "",
   "reporting_basis": "original",
-  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'ArF'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Citation to be confirmed against the report."
+  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'ArF'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Source: Nicholas Brown and Saif M. Khan, \"DUV Immersion Lithography: The Foundation of the US AI Advantage\" (Center for Technology & Statecraft, September 2026), Figure 6, https://techstatecraft.org/duv/. Reproduced with credit, pending CTS's confirmation."
  },
  {
   "observation_id": "REF-ASP-EBEAM-INSPECTION-2026",
@@ -138,7 +138,7 @@
   "precision": "bounded_as_reported",
   "revision_of": "",
   "reporting_basis": "original",
-  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'E-beam inspection'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Citation to be confirmed against the report."
+  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'E-beam inspection'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Source: Nicholas Brown and Saif M. Khan, \"DUV Immersion Lithography: The Foundation of the US AI Advantage\" (Center for Technology & Statecraft, September 2026), Figure 6, https://techstatecraft.org/duv/. Reproduced with credit, pending CTS's confirmation."
  },
  {
   "observation_id": "REF-ASP-ETCH-2026",
@@ -185,7 +185,7 @@
   "precision": "bounded_as_reported",
   "revision_of": "",
   "reporting_basis": "original",
-  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'Etch'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Citation to be confirmed against the report."
+  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'Etch'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Source: Nicholas Brown and Saif M. Khan, \"DUV Immersion Lithography: The Foundation of the US AI Advantage\" (Center for Technology & Statecraft, September 2026), Figure 6, https://techstatecraft.org/duv/. Reproduced with credit, pending CTS's confirmation."
  },
  {
   "observation_id": "REF-ASP-DEPOSITION-2026",
@@ -232,7 +232,7 @@
   "precision": "bounded_as_reported",
   "revision_of": "",
   "reporting_basis": "original",
-  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'Deposition'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Citation to be confirmed against the report."
+  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'Deposition'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Source: Nicholas Brown and Saif M. Khan, \"DUV Immersion Lithography: The Foundation of the US AI Advantage\" (Center for Technology & Statecraft, September 2026), Figure 6, https://techstatecraft.org/duv/. Reproduced with credit, pending CTS's confirmation."
  },
  {
   "observation_id": "REF-ASP-KRF-2026",
@@ -279,7 +279,7 @@
   "precision": "bounded_as_reported",
   "revision_of": "",
   "reporting_basis": "original",
-  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'KrF'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Citation to be confirmed against the report."
+  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'KrF'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Source: Nicholas Brown and Saif M. Khan, \"DUV Immersion Lithography: The Foundation of the US AI Advantage\" (Center for Technology & Statecraft, September 2026), Figure 6, https://techstatecraft.org/duv/. Reproduced with credit, pending CTS's confirmation."
  },
  {
   "observation_id": "REF-ASP-IMPLANT-2026",
@@ -326,7 +326,7 @@
   "precision": "bounded_as_reported",
   "revision_of": "",
   "reporting_basis": "original",
-  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'Ion implantation'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Citation to be confirmed against the report."
+  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'Ion implantation'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Source: Nicholas Brown and Saif M. Khan, \"DUV Immersion Lithography: The Foundation of the US AI Advantage\" (Center for Technology & Statecraft, September 2026), Figure 6, https://techstatecraft.org/duv/. Reproduced with credit, pending CTS's confirmation."
  },
  {
   "observation_id": "REF-ASP-OPTICAL-METROLOGY-2026",
@@ -373,7 +373,7 @@
   "precision": "bounded_as_reported",
   "revision_of": "",
   "reporting_basis": "original",
-  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'Optical metrology'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Citation to be confirmed against the report."
+  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'Optical metrology'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Source: Nicholas Brown and Saif M. Khan, \"DUV Immersion Lithography: The Foundation of the US AI Advantage\" (Center for Technology & Statecraft, September 2026), Figure 6, https://techstatecraft.org/duv/. Reproduced with credit, pending CTS's confirmation."
  },
  {
   "observation_id": "REF-ASP-CMP-2026",
@@ -420,7 +420,7 @@
   "precision": "bounded_as_reported",
   "revision_of": "",
   "reporting_basis": "original",
-  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'CMP'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Citation to be confirmed against the report."
+  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'CMP'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Source: Nicholas Brown and Saif M. Khan, \"DUV Immersion Lithography: The Foundation of the US AI Advantage\" (Center for Technology & Statecraft, September 2026), Figure 6, https://techstatecraft.org/duv/. Reproduced with credit, pending CTS's confirmation."
  },
  {
   "observation_id": "REF-ASP-HYBRID-BONDING-2026",
@@ -467,7 +467,7 @@
   "precision": "bounded_as_reported",
   "revision_of": "",
   "reporting_basis": "original",
-  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'Hybrid bonding'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Citation to be confirmed against the report."
+  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'Hybrid bonding'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Source: Nicholas Brown and Saif M. Khan, \"DUV Immersion Lithography: The Foundation of the US AI Advantage\" (Center for Technology & Statecraft, September 2026), Figure 6, https://techstatecraft.org/duv/. Reproduced with credit, pending CTS's confirmation."
  },
  {
   "observation_id": "REF-ASP-TCB-2026",
@@ -514,7 +514,7 @@
   "precision": "bounded_as_reported",
   "revision_of": "",
   "reporting_basis": "original",
-  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'TCB'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Citation to be confirmed against the report."
+  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'TCB'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Source: Nicholas Brown and Saif M. Khan, \"DUV Immersion Lithography: The Foundation of the US AI Advantage\" (Center for Technology & Statecraft, September 2026), Figure 6, https://techstatecraft.org/duv/. Reproduced with credit, pending CTS's confirmation."
  },
  {
   "observation_id": "REF-ASP-ATE-2026",
@@ -561,6 +561,6 @@
   "precision": "bounded_as_reported",
   "revision_of": "",
   "reporting_basis": "original",
-  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'ATE'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Citation to be confirmed against the report."
+  "notes": "REFERENCE TIER, NOT A DENOMINATOR. Third-party per-system cost band for 'ATE'. Bounds are as published and must not be averaged into a point estimate. Publisher methodology, geography, vintage and category definition are unverified and are not reconciled to atlas categories. Not usable to derive market share, localisation rate or any published figure. Source: Nicholas Brown and Saif M. Khan, \"DUV Immersion Lithography: The Foundation of the US AI Advantage\" (Center for Technology & Statecraft, September 2026), Figure 6, https://techstatecraft.org/duv/. Reproduced with credit, pending CTS's confirmation."
  }
 ]

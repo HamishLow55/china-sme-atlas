@@ -11,7 +11,7 @@
     "page_count": 159,
     "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-11/abdb4926-b75d-4c90-b255-4efcc37ad6f8.PDF",
     "sha256": "12e7e79eea6589b461b1b1030a2cf2e00257dba8051d9491200469b837317163",
-    "notes": "Acquired directly from the SZSE disclosure static-file host, per the local-first rule, into 'the maintainer's local archive (not distributed): Financial reports/JSG (Jingsheng Mechanical & Electrical) filings/jsg_fy2025_annual_report.pdf'. sha256 and the 159-page count were both computed locally (shasum -a 256; pdfinfo). Printed page numbers match physical page numbers throughout (no offset); confirmed directly against pp7, 11, 20, 22 and 24 (each prints its own physical page number as footer)."
+    "notes": "Acquired directly from the SZSE disclosure static-file host, per the local-first rule, into the maintainer's local archive (not distributed). sha256 and the 159-page count were both computed locally (shasum -a 256; pdfinfo). Printed page numbers match physical page numbers throughout (no offset); confirmed directly against pp7, 11, 20, 22 and 24 (each prints its own physical page number as footer)."
   },
   {
     "source_id": "jsg_q3_2026",

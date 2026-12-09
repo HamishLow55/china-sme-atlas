@@ -13,19 +13,14 @@ from pathlib import Path
 from .core import ROOT, ValidationError, build, digest, load, read_json, require, snapshot, validate, validate_observation, verify_assets, write_json
 
 def discover(workspace,vault,tracker):
-    """Bounded, local-only catalogue; explicit roots avoid protected content."""
+    """Bounded, local-only catalogue of AMEC/NAURA-named files under the supplied roots; protected content is skipped."""
     require(workspace.is_dir() and vault.is_dir(),'Workspace/vault missing')
     sources=load()['sources']; by_hash={s['sha256']:s['source_id'] for s in sources.values()}
     files=set()
     from .library import _files, _allowed
-    for folder in (workspace/'Financial reports',workspace/'Assorted sources'):
+    for folder in (workspace,vault):
         for p in _files([folder])[0]:
             if p.is_file() and p.suffix.lower() in {'.pdf','.md','.csv'} and re.search('amec|naura|china[+_]micro|中微|北方华创',str(p),re.I):files.add(p)
-    for folder in [vault/'CC docs/1 Primary sources/China SME sources/AMEC reports',vault/'CC docs/1 Primary sources/China SME sources/NAURA reports',vault/'CC docs/2 Analysis/Etch & HAR']:
-        for p in _files([folder])[0]:
-            if p.is_file() and p.suffix.lower() in {'.pdf','.md','.csv'}:files.add(p)
-    p=vault/'CC docs/2 Analysis/SME Accuracy Study/SME_Accuracy/AMEC_Etch_Equipment_Milestones.md'
-    if p.exists():files.add(p)
     local=ROOT/'local';local.mkdir(exist_ok=True)
     db=sqlite3.connect(local/'catalog.sqlite');db.execute('DROP TABLE IF EXISTS documents')
     db.execute('CREATE TABLE documents (path TEXT PRIMARY KEY, sha256 TEXT, source_id TEXT, company TEXT, text TEXT)')
@@ -57,7 +52,7 @@ def discover(workspace,vault,tracker):
         if sid not in paths or not Path(paths[sid]).is_file():paths[sid]=p
     write_json(local/'source_paths.json',paths)
     write_json(local/'source_catalog.json',records);write_json(local/'tracker_inventory.json',rows)
-    report={'catalogued_locations':len(records),'unique_content_hashes':len({r['sha256'] for r in records}),'curated_sources_resolved':len(resolved),'tracker_records':len(rows),'tracker_existing_paths':sum(r['tracked_path_exists'] for r in rows),'scope':'AMEC/NAURA named local archives; their vault extracts; Etch & HAR; AMEC milestone note. Not a vault-wide inventory.','warning':'Tracker missing path/download flag does not establish local absence.'}
+    report={'catalogued_locations':len(records),'unique_content_hashes':len({r['sha256'] for r in records}),'curated_sources_resolved':len(resolved),'tracker_records':len(rows),'tracker_existing_paths':sum(r['tracked_path_exists'] for r in rows),'scope':'AMEC/NAURA-named files under the supplied workspace and vault roots. Not a full inventory.','warning':'Tracker missing path/download flag does not establish local absence.'}
     write_json(local/'discovery_report.json',report)
     return report
 
@@ -75,39 +70,6 @@ def search(query,limit):
 
 def publish(vault,apply=False):
     raise ValidationError('Vault publishing is retired; use canonical repository evidence.')
-    from .library import _allowed
-    require(_allowed(vault),'Protected vault path')
-    build();files={
-        ROOT/'build/Atlas Data View.md':vault/'CC docs/2 Analysis/SME Equipment Atlas/Atlas Data View.md',
-        ROOT/'build/series.csv':vault/'CC docs/2 Analysis/SME Equipment Atlas/atlas_series_v2.csv',
-        ROOT/'build/all_observations.csv':vault/'CC docs/2 Analysis/SME Equipment Atlas/atlas_all_observations.csv',
-        ROOT/'build/Atlas Coverage View.md':vault/'CC docs/2 Analysis/SME Equipment Atlas/Atlas Coverage View.md',
-        ROOT/'build/Atlas Reconciliation View.md':vault/'CC docs/3 Working research (speculative)/SME Equipment Atlas/Atlas Reconciliation View.md',
-        ROOT/'build/run_manifest.json':vault/'CC docs/3 Working research (speculative)/SME Equipment Atlas/atlas_run_manifest.json',
-    }
-    # Raw canonical observations are exported to Tier 1, not edited in the vault.
-    write_json(ROOT/'build/atlas_observations_v2.json',list(load()['observations'].values()))
-    files[ROOT/'build/atlas_observations_v2.json']=vault/'CC docs/1 Primary sources/Market & revenue data/SME Equipment Atlas/atlas_observations_v2.json'
-    home=vault/'CC docs/2 Analysis/SME Equipment Atlas/Equipment Atlas.md'
-    require(all(_allowed(p) and p.resolve().is_relative_to(vault.resolve()) for p in [home,*files.values()]),'Publishing destination escapes vault or targets protected content')
-    body='# Equipment Atlas\n\nStart here for the second pilot. Structured evidence is versioned in [the GitHub repository](https://github.com/HamishLow55/china-sme-atlas); this page is yours to edit and is never overwritten.\n\n![[Atlas Data View]]\n\n## Reconciliation and Models\n\n[[Atlas Reconciliation View]] separates derived estimates and unresolved market-share work from source observations.\n\n## Working Notes\n\nAdd interpretation, questions and drafting here.\n\n## Updating\n\nSee the repository README for local discovery, validation, proposed evidence batches, snapshots and publishing. The original [[Etching Pilot]] remains a historical pilot; its CSVs and refresh script are no longer the current dataset.\n'
-    if apply:
-        require(vault.is_dir(),'Vault missing')
-        for src,dst in files.items():
-            dst.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(src,dst)
-        # Machine-specific original links belong only in the local vault export.
-        paths_file=ROOT/'local/source_paths.json'
-        if paths_file.exists():
-            from .library import _allowed
-            sources=load()['sources'];verified={sid:path for sid,path in read_json(paths_file).items() if sid in sources and _allowed(Path(path)) and Path(path).is_file() and digest(path)==sources[sid]['sha256']}
-            for filename in ['Atlas Data View.md','Atlas Coverage View.md']:
-                target=vault/'CC docs/2 Analysis/SME Equipment Atlas'/filename
-                rendered=target.read_text(encoding='utf-8')
-                for sid,path in verified.items():
-                    rendered=rendered.replace(f'(local source: `{sid}`)',f'([local original]({Path(path).resolve().as_uri()}))')
-                target.write_text(rendered,encoding='utf-8')
-        if not home.exists():home.write_text(body,encoding='utf-8')
-    return {'apply':apply,'generated_targets':[str(p) for p in files.values()],'human_page_created_only_if_absent':str(home)}
 
 def check_batch(path, registries=None, metric_decisions=None):
     from .intake import allowed_inputs
@@ -303,7 +265,7 @@ def main():
     p=sub.add_parser('coverage-gaps');p.add_argument('--limit',type=int,default=0)
     p=sub.add_parser('duplicates');p.add_argument('--limit',type=int,default=0)
     p=sub.add_parser('snapshot');p.add_argument('destination',type=Path)
-    # Vault publishing retired by user directive; legacy function retained for history.
+    # Vault publishing is retired; publish() only raises.
     sub.add_parser('statistics-build');sub.add_parser('statistics-check')
     args=parser.parse_args()
     try:

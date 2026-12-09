@@ -147,7 +147,7 @@ def check_statistics(root=ROOT):
         result[key]=matched
     _unique(base/'eurostat/eu_exports_to_china_hk_monthly.csv',('reporter','partner','hs6','flow','indicator','period'))
     _unique(base/'eurostat/fx_annual_per_eur.csv',('currency','year'))
-    for n,k in (('semiconductor_equipment_annual',('year','level','category_en')),('semiconductor_equipment_top10',('year','rank')),
+    for n,k in (('semiconductor_equipment_annual',('year','level','category_en')),
                 ('semiconductor_equipment_h1',('year','scope')),('bulletins',('issue',))):_unique(base/f'cepea/{n}.csv',k)
     require(all(re.fullmatch(r'[a-f0-9]{64}',r['sha256']) for r in read_csv(base/'cepea/bulletins.csv')),'cepea/bulletins.csv: invalid sha256')
     return result

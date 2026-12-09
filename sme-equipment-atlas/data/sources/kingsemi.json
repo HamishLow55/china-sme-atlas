@@ -79,7 +79,7 @@
     "sha256": "fc1b5cd46d088ee06a74359d9af8c2a2abfa440f4ca27f15bb5f63c98424b50e",
     "source_type": "company_annual_report",
     "original_document_id": "kingsemi_annual_2019",
-    "notes": "Downloaded directly from the cninfo static-finalpage URL recorded above; sha256 and page_count computed locally with shasum -a 256 and pdfinfo. PDF title-page and body text confirm company code 688037 / 芯源微 and the stated reporting period. Original PDF saved under Financial reports/Kingsemi filings/, outside Git.",
+    "notes": "Downloaded directly from the cninfo static-finalpage URL recorded above; sha256 and page_count computed locally with shasum -a 256 and pdfinfo. PDF title-page and body text confirm company code 688037 / 芯源微 and the stated reporting period. Original PDF saved in the maintainer's local archive, outside Git.",
     "page_count": 226,
     "locator_kind": "pdf"
   },
@@ -93,7 +93,7 @@
     "sha256": "4bf2f6c405cfc904dc4c49499c56f99f660cd58bf38599bc1df7f9f5a5d67108",
     "source_type": "company_annual_report",
     "original_document_id": "kingsemi_annual_2020",
-    "notes": "Downloaded directly from the cninfo static-finalpage URL recorded above; sha256 and page_count computed locally with shasum -a 256 and pdfinfo. PDF title-page and body text confirm company code 688037 / 芯源微 and the stated reporting period. Original PDF saved under Financial reports/Kingsemi filings/, outside Git.",
+    "notes": "Downloaded directly from the cninfo static-finalpage URL recorded above; sha256 and page_count computed locally with shasum -a 256 and pdfinfo. PDF title-page and body text confirm company code 688037 / 芯源微 and the stated reporting period. Original PDF saved in the maintainer's local archive, outside Git.",
     "page_count": 224,
     "locator_kind": "pdf"
   },
@@ -107,7 +107,7 @@
     "sha256": "04d325b9df668795252f7e7d4412fb6aeb0db3d3df4d3e6d4e5a9f16940bf036",
     "source_type": "company_annual_report",
     "original_document_id": "kingsemi_annual_2021",
-    "notes": "Downloaded directly from the cninfo static-finalpage URL recorded above; sha256 and page_count computed locally with shasum -a 256 and pdfinfo. PDF title-page and body text confirm company code 688037 / 芯源微 and the stated reporting period. Original PDF saved under Financial reports/Kingsemi filings/, outside Git.",
+    "notes": "Downloaded directly from the cninfo static-finalpage URL recorded above; sha256 and page_count computed locally with shasum -a 256 and pdfinfo. PDF title-page and body text confirm company code 688037 / 芯源微 and the stated reporting period. Original PDF saved in the maintainer's local archive, outside Git.",
     "page_count": 264,
     "locator_kind": "pdf"
   },
@@ -121,7 +121,7 @@
     "sha256": "ce5daa1e80013002d52d75837abf8acd9a050ad47b5e56eaac641f7ec9953ff1",
     "source_type": "company_annual_report",
     "original_document_id": "kingsemi_annual_2022",
-    "notes": "Downloaded directly from the cninfo static-finalpage URL recorded above; sha256 and page_count computed locally with shasum -a 256 and pdfinfo. PDF title-page and body text confirm company code 688037 / 芯源微 and the stated reporting period. Original PDF saved under Financial reports/Kingsemi filings/, outside Git.",
+    "notes": "Downloaded directly from the cninfo static-finalpage URL recorded above; sha256 and page_count computed locally with shasum -a 256 and pdfinfo. PDF title-page and body text confirm company code 688037 / 芯源微 and the stated reporting period. Original PDF saved in the maintainer's local archive, outside Git.",
     "page_count": 279,
     "locator_kind": "pdf"
   },
@@ -135,7 +135,7 @@
     "sha256": "f69d5631ce2df45804bcf16576678b5aff24c076281a9edb150094a7d48e8377",
     "source_type": "company_interim_report",
     "original_document_id": "kingsemi_h1_2024",
-    "notes": "Downloaded directly from the cninfo static-finalpage URL recorded above; sha256 and page_count computed locally with shasum -a 256 and pdfinfo. PDF title-page and body text confirm company code 688037 / 芯源微 and the stated reporting period. Original PDF saved under Financial reports/Kingsemi filings/, outside Git.",
+    "notes": "Downloaded directly from the cninfo static-finalpage URL recorded above; sha256 and page_count computed locally with shasum -a 256 and pdfinfo. PDF title-page and body text confirm company code 688037 / 芯源微 and the stated reporting period. Original PDF saved in the maintainer's local archive, outside Git.",
     "page_count": 209,
     "locator_kind": "pdf"
   },
@@ -149,7 +149,7 @@
     "sha256": "7d435eb9517ee667f1cb8a193b24b44a710d63f32c717b6ba5c3e838b281cebe",
     "source_type": "company_interim_report",
     "original_document_id": "kingsemi_h1_2025",
-    "notes": "Downloaded directly from the cninfo static-finalpage URL recorded above; sha256 and page_count computed locally with shasum -a 256 and pdfinfo. PDF title-page and body text confirm company code 688037 / 芯源微 and the stated reporting period. Original PDF saved under Financial reports/Kingsemi filings/, outside Git.",
+    "notes": "Downloaded directly from the cninfo static-finalpage URL recorded above; sha256 and page_count computed locally with shasum -a 256 and pdfinfo. PDF title-page and body text confirm company code 688037 / 芯源微 and the stated reporting period. Original PDF saved in the maintainer's local archive, outside Git.",
     "page_count": 199,
     "locator_kind": "pdf"
   },

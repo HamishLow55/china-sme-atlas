@@ -21,8 +21,9 @@ Publisher: 中国电子专用设备工业协会 (China Electronics Production Eq
 | File | Grain | Notes |
 |---|---|---|
 | `semiconductor_equipment_annual.csv` | year × level × category | Taken from each June bulletin's annual semiconductor-equipment analysis (《X年中国半导体设备经济运行分析》), **as first reported**. `n_firms`, `source_bulletin` and `note` hold sample size and later revisions (e.g. 2022 IC 288.92 later cited as 319; 2024 restated on the 2025 sample) |
-| `semiconductor_equipment_top10.csv` | year × rank | Top 10 by semiconductor-equipment revenue, with profit. Includes solar-equipment makers |
 | `semiconductor_equipment_h1.csv` | year × scope | H1 totals and IC growth/share from September bulletins. Where a bulletin gives only growth and share, the revenue cell is blank and the share is in `note` |
 | `bulletins.csv` | one row per issue, 2022-01 → 2026-08 (44 issues) | Repost URL, sha256, page count, issue date, and `contents` flags from text search (indicative only) |
 
 Values were transcribed by hand from the PDFs (2026-09-23). Each row names its bulletin issue.
+
+Only industry totals are included. The bulletins' firm-level top-10 rankings are not part of this repository.

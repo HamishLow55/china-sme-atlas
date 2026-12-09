@@ -1,0 +1,43 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Institute for AI Policy and Strategy (IAPS)
+
+Except where otherwise noted, the data, estimates, judgements and text that
+IAPS created for this repository are licensed under the Creative Commons
+Attribution 4.0 International License.
+
+  Summary: https://creativecommons.org/licenses/by/4.0/
+  Legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+You may share and adapt this material for any purpose, including commercially,
+as long as you give appropriate credit, provide a link to the license and
+indicate if changes were made.
+
+What this license covers
+------------------------
+
+- reference/ (judgement tables)
+- projects/*/estimates/ and projects/*/results/
+- projects/unlisted_vendors/sources/long_tail_census_2026-10.csv
+- docs/
+- the README files
+- the Equipment Atlas's own structure, classifications, notes, coverage,
+  reconciliation and review records in sme-equipment-atlas/data/
+
+What it does not cover
+----------------------
+
+- Code. Code is licensed under the MIT License; see LICENSE.
+- Third-party material. This includes the published statistics in
+  sme-equipment-atlas/statistics/ and sme_analysis/fx_per_eur.csv, and the
+  reported figures and short excerpts in sme-equipment-atlas/data/ that come
+  from company filings, the Center for Technology & Statecraft and other
+  publishers. These remain under their publishers' own terms. IAPS grants no
+  rights in them. See "License and sources" in README.md.
+
+How to credit
+-------------
+
+Institute for AI Policy and Strategy (IAPS), China SME Atlas and analysis,
+https://github.com/HamishLow55/china-sme-atlas. Please also credit the
+original source of any third-party figure you use.

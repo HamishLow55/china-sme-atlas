@@ -31,6 +31,7 @@ The ledger currently holds 16,052 observations and 632 product/platform records 
 
 - **Original documents.** Filings are not redistributed. Each source record gives its URL, SHA-256 and page count, so the cited page can be retrieved and checked.
 - **Licensed data.** No values from paid analyst or broker products are stored. The validator rejects observations from any dataset not cleared for the repository (`git_values_allowed`).
+- **A license over third-party material.** Published statistics, filing figures and excerpts, and the CTS reference price ranges stay under their publishers' terms. See [License and sources](../README.md#license-and-sources) in the root README.
 
 ## Commands
 

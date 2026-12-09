@@ -180,7 +180,7 @@
       "acmr_us_2024",
       "acmr_us_2025"
     ],
-    "notes": "Reviewed source IDs name held annual originals, not the missing interim. Local workspace/OSINT/Downloads inventory did not locate the US H1 original. Issuer quarterly-results route leads to https://ir.acmr.com/sec-filings/sec-filing/10-q/0001628280-26-054832 ; official PDF https://ir.acmr.com/static-files/a551ea7a-b44d-42d7-a7cd-9b174bd53909 remains unavailable to local downloader. Alternative official Q2 results PDF https://ir.acmr.com/static-files/6457e125-6b02-4dc9-8a4c-1c7a2ba11d5a also returned HTTP403. Web-readable material is not registered without an archived original hash. No values imported from those pages. Captured Shanghai H1 keys are not a substitute for US parent results.",
+    "notes": "Reviewed source IDs name held annual originals, not the missing interim. Local archive/OSINT inventory did not locate the US H1 original. Issuer quarterly-results route leads to https://ir.acmr.com/sec-filings/sec-filing/10-q/0001628280-26-054832 ; official PDF https://ir.acmr.com/static-files/a551ea7a-b44d-42d7-a7cd-9b174bd53909 remains unavailable to local downloader. Alternative official Q2 results PDF https://ir.acmr.com/static-files/6457e125-6b02-4dc9-8a4c-1c7a2ba11d5a also returned HTTP403. Web-readable material is not registered without an archived original hash. No values imported from those pages. Captured Shanghai H1 keys are not a substitute for US parent results.",
     "next_action": "Acquire a valid public original through an available download route, then hash/register and extract key financials plus operational topics. Do not repeat failed requests without a changed route; retained-source work is dispositioned, not complete US H1 coverage."
   }
 ]
