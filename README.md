@@ -36,6 +36,10 @@ Each project has a `README.md` (question, method, caveats), a `run.py` and commi
 - Original filings and other source documents. Each Atlas source gives its URL, SHA-256 and page count.
 - Internal working notes, agent briefs and review logs.
 
+## Third-party sources
+
+- **Center for Technology & Statecraft (CTS).** The 12 per-system price ranges in `sme-equipment-atlas/data/observations/market_reference_asp.json` reproduce Figure 6 of Nicholas Brown and Saif M. Khan, "DUV Immersion Lithography: The Foundation of the US AI Advantage" (CTS, September 2026), https://techstatecraft.org/duv/. They are reproduced with credit, pending CTS's confirmation.
+
 ## Quick start
 
 ```sh
