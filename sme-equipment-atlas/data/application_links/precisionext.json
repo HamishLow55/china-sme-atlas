@@ -1,0 +1,34 @@
+[
+  {
+    "application_id": "advanced_packaging",
+    "entity_id": "precisionext",
+    "category_id": "bonding_tcb",
+    "platform_id": "precisionext_loong_tcb",
+    "source_id": "precisionext_cfol_cowos_20250314",
+    "page": 1,
+    "excerpt": "…完成了国产AI芯片的CoWoS-L测试打样…",
+    "status": "source_checked",
+    "link_id": "precisionext-advanced-packaging-1",
+    "scope_note": "C-FOL reports a completed CoWoS-L customer trial for a domestic AI chip. The review classified this as supplier capability. Volume production and customer qualification remain unconfirmed.",
+    "reviewer": "claude_w13_records_verifier",
+    "review_date": "2026-10-07",
+    "link_kind": "supplier_capability",
+    "notes": "Review confirmed the CoWoS-L trial and retained supplier_capability."
+  },
+  {
+    "application_id": "hbm",
+    "entity_id": "precisionext",
+    "category_id": "bonding_tcb",
+    "platform_id": "precisionext_loong_tcb",
+    "source_id": "precisionext_cfol_cowos_20250314",
+    "page": 1,
+    "excerpt": "Loong系列…支持HBM堆叠…",
+    "status": "source_checked",
+    "link_id": "precisionext-hbm-1",
+    "scope_note": "C-FOL relays a claim of support for HBM stacking. Customer identity, order volume and qualification remain unconfirmed.",
+    "reviewer": "claude_w13_records_verifier",
+    "review_date": "2026-10-07",
+    "link_kind": "supplier_capability",
+    "notes": "Review confirmed an explicit HBM reference and retained supplier_capability."
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "platform_id": "precisionext_loong_tcb",
+    "entity_id": "precisionext",
+    "category_id": "bonding_tcb",
+    "name": "Loong",
+    "aliases": [
+      "Loong TCB",
+      "Loong Thermal Compression Bonder",
+      "Loong WS",
+      "Loong F"
+    ],
+    "evidence": {
+      "source_id": "precisionext_solutions_20261007",
+      "page": 1,
+      "excerpt": "Advanced Packaging Equipment Loong Thermal Compression Bonder Phoenix 350 Lite Thermal Comperssion Bonder XBonder Pro Mass Transfer PLP Thorn Die Attach",
+      "status": "source_checked",
+      "reviewer": "claude_w13_records_verifier",
+      "review_date": "2026-10-07"
+    },
+    "reported_maturity": "catalogued_tcb_platform_with_completed_cowos_l_customer_test_sampling_2025",
+    "maturity_as_reported_in": "precisionext_cfol_cowos_20250314",
+    "notes": "The issuer lists Loong as a thermal compression bonder. Future Semiconductor (27 May 2024) identifies Loong WS for C2W and C2S and Loong F for fluxless HBM development. C-FOL (14 March 2025) reports CoWoS-L sampling for a domestic AI chip. These milestones establish neither volume shipments nor customer qualification. Loong TCB is shorthand. The original review verified the model names and the two dated milestones.",
+    "maturity_history": [
+      {
+        "source_id": "precisionext_fsemi_loong_hbm_20240527",
+        "page": 1,
+        "excerpt": "…推出 Loong WS及 Loong F系列产品…Loong F为下一代的HBM3E和HBM技术准备的Fluxless工艺设备…",
+        "status": "pending",
+        "reviewer": "",
+        "review_date": "",
+        "reported_maturity": "loong_ws_and_loong_f_platform_launch_loong_f_prepared_for_next_gen_hbm3e",
+        "as_of": "2024-05-27",
+        "date_basis": "source_stated_date",
+        "claim_kind": "company_reported",
+        "notes": "Trade-press article dated 2024-05-27 on its own page, relaying the company's R&D narrative. 'Prepared for' (准备) next-generation HBM3E/HBM is a development/readiness statement, not a shipped or qualified-for-HBM-production claim."
+      },
+      {
+        "source_id": "precisionext_cfol_cowos_20250314",
+        "page": 1,
+        "excerpt": "…Loong系列TCB设备…完成了国产AI芯片的CoWoS-L测试打样…",
+        "status": "pending",
+        "reviewer": "",
+        "review_date": "",
+        "reported_maturity": "cowos_l_customer_test_sampling_completed_first_domestic_tcb_breakthrough",
+        "as_of": "2025-03-14",
+        "date_basis": "source_stated_date",
+        "claim_kind": "company_reported",
+        "notes": "Trade-press article dated 2025-03-14 10:33:45 on its own page. A completed customer test-sampling milestone for an AI-chip CoWoS-L process, named by the outlet as the first such breakthrough for a domestic TCB tool; not a mass-production, shipment-volume or named-customer claim."
+      }
+    ]
+  }
+]

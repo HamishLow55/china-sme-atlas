@@ -1,0 +1,4 @@
+year,domestic_revenue_usd_m,estimates_usd_m_base,imports_usd_m,litho_imports_usd_m,other_imports_usd_m,added_imports_usd_m,market_usd_m,share_with_estimates,share_with_estimates_min,share_with_estimates_max,market_ex_litho_usd_m,share_ex_litho,litho_market_usd_m,share_customs_groups,share_ex_litho_customs_groups
+2023,4958.0527,505.3736,32883.0592,8736.3581,24146.7011,571.1700,38346.4855,0.1425,0.1354,0.1589,29573.4254,0.1835,8773.0602,0.1448,0.1873
+2024,7030.6779,707.2885,39259.1330,10723.4286,28535.7044,769.9800,46997.0993,0.1646,0.1538,0.1892,36230.5832,0.2124,10766.5161,0.1674,0.2170
+2025,9240.1457,1081.7713,40625.8633,10621.3662,30004.4971,826.3700,50947.7803,0.2026,0.1787,0.2327,40272.1306,0.2550,10675.6496,0.2061,0.2604

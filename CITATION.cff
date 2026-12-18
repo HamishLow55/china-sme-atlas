@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the repository and the IAPS report it accompanies."
+title: "China SME Atlas and analysis"
+type: dataset
+authors:
+  - family-names: Low
+    given-names: Hamish
+    affiliation: "Institute for AI Policy and Strategy (IAPS)"
+repository-code: "https://github.com/HamishLow55/china-sme-atlas"
+date-released: 2026-12-18
+license:
+  - CC-BY-4.0
+  - MIT
+preferred-citation:
+  type: report
+  title: "From Wafer to Stack: Assessing China’s High-Bandwidth Memory Equipment"
+  authors:
+    - family-names: Low
+      given-names: Hamish
+  institution:
+    name: "Institute for AI Policy and Strategy (IAPS)"
+  year: 2027
