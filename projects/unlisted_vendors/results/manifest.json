@@ -2,14 +2,14 @@
   "project": "unlisted_vendors",
   "run_date": "2026-12-18",
   "analysis_repo": {
-    "commit": "afb8015cfeb6082f82ea161c9698c1b8683713cf",
-    "dirty": true
+    "commit": "7857c807574681b6bc7b03a7cb0bb96d1e14f8ac",
+    "dirty": false
   },
   "atlas": [
     {
       "label": "pinned submodule",
-      "commit": "afb8015cfeb6082f82ea161c9698c1b8683713cf",
-      "dirty": true,
+      "commit": "7857c807574681b6bc7b03a7cb0bb96d1e14f8ac",
+      "dirty": false,
       "inputs": {
         "statistics/cepea/semiconductor_equipment_annual.csv": "712be0ba7d5a8c4b7ecdcf9482833af6e5050f08713d223bccaf2d1f163cc0a8",
         "statistics/eurostat/fx_annual_per_eur.csv": "6e02c93b989c5781ae8d93ed6ff9511538ebf2b06d638442c72fc917a86fa0ca"
@@ -17,8 +17,8 @@
     }
   ],
   "reference_tables": {
-    "reference/assumptions.csv": "6ac732d711b940f9c94f07ccf17155f69426e92f627645361c81fcb28670327c",
-    "reference/customs_segment_map.csv": "a1d237a0bdc74e4b7c9563d302c61a1664511decb3d4b9a49c2727522fd7b128",
+    "reference/assumptions.csv": "b859ec8c8e1e7a175f054624df644f79bf54f10d5ec60379bf6e4eca1fb3557d",
+    "reference/customs_segment_map.csv": "b1bc505c34bc79be340d00e6efa12a110ab681b4fc95d3dcdd035096406a63ee",
     "reference/geography_splits.csv": "6eeb029ee73548eb6712d5b46fca179cf783ed86f96b2ef18b09d47c135c138e",
     "reference/hbm_step_market_map.csv": "bd90929946961770f196b860bc8601221a2e37b193deb8be0725a6c022dcab1f",
     "reference/hbm_tool_stack.csv": "2635139d868e5146376d2dd9952f55aeaee4fb50dbbe7155703d24f48c276c11",
